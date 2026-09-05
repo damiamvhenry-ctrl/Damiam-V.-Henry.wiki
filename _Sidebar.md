@@ -1,4 +1,5 @@
 * [Home](Home)
+* [About](About)
 * [Works](Works)
 * [Contact](Contact)
 * [Medium](https://medium.com/@yourprofile)
