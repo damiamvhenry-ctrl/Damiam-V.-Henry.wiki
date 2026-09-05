@@ -1,0 +1,5 @@
+* [Home](Home)
+* [Works](Works)
+* [Contact](Contact)
+* [Medium](https://medium.com/@yourprofile)
+* [Substack](https://substack.com/yourprofile)
