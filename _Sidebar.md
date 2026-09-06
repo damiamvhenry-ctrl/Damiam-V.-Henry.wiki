@@ -2,7 +2,7 @@
 * [About](About)
 * [Works](Works)
 * [Audios](Audios)
-* [CoreBeliefs](Core Beliefs)
+* [Beliefs](Core Beliefs)
 * [Contact](Contact)
 * [Medium](https://medium.com/@yourprofile)
 * [Substack](https://substack.com/yourprofile)
